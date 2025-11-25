@@ -35,4 +35,14 @@ This repository contains the data cleaning work performed on the Online Retail D
 
 To prepare a high-quality dataset suitable for:
 
+- Analysis
+
+- Reporting
+
+- Visualization
+
+- Business insights
+
+ETL/Data Engineering workflows
+
 
